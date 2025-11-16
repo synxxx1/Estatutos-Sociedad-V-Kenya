@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estatutos Sociedad V Kenya</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:900,700,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: linear-gradient(115deg, #21285a 25%, #009afd 88%, #e3e3e3 100%);
+      color: #f5f6fa;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    header {
+      background: rgba(26,33,65, 0.97);
+      text-align: center;
+      padding: 2.4em 1em 2em 1em;
+      position: relative;
+      box-shadow: 0 6px 32px #009afd29;
+      border-bottom: 4px solid #ffe274;
+    }
+    header h1 {
+      font-size: 2.7em;
+      margin: .1em 0 0 0;
+      letter-spacing: .14em;
+      font-weight: 900;
+      color: #ffe274;
+      background: linear-gradient(90deg,#ffe274 34%, #009afd 80%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 3px 18px #05081c30;
+      filter: brightness(1.15);
+    }
+    nav {
+      margin-top: 1.5em;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 700;
+      font-size: 1.09em;
+      letter-spacing: 1px;
+      border-bottom: 2.5px solid transparent;
+      border-radius: 4px;
+      padding-bottom: 2px;
+      transition: color .19s, border-color .20s, background 0.26s;
+      background: rgba(255,226,116,0.08);
+    }
+    nav a:hover, nav a.active {
+      color: #ffe274;
+      border-bottom: 2.5px solid #ffe274;
+      background: linear-gradient(90deg,#009afd 10%, #ffe27425 80%);
+    }
+    .hero-bar {
+      max-width: 970px;
+      margin: -2.2em auto 2.0em auto;
+      background: linear-gradient(90deg,#ffe274 13%, #009afd 70%);
+      border-radius: 18px;
+      box-shadow: 0 8px 54px #009afd21;
+      text-align: center;
+      color: #1c2c5b;
+      font-size: 1.4em;
+      padding: 1.2em 2em;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      border: 1.5px solid #f7e58e;
+      filter: brightness(1.07);
+    }
+    .estatutos-nav {
+      margin: 2.4em 0 2.4em 0;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 26px;
+    }
+    .nav-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(140deg,#fffbe9 19%, #ffe27427 87%);
+      border: 1.2px solid #ffe274bb;
+      box-shadow: 0 3px 28px #ffe2741b, 0 2px 12px #009afd1b;
+      border-radius: 16px;
+      padding: 2.2em .7em 1.6em .7em;
+      color: #153269;
+      text-decoration: none;
+      font-weight:700;
+      font-size: 1.07em;
+      position: relative;
+      transition: background .22s, color .18s, transform .18s, box-shadow .26s;
+      min-height: 108px;
+    }
+    .nav-card span {
+      font-size: 2.2em;
+      margin-bottom: .37em;
+      color: #009afd;
+      filter: brightness(1.18);
+      text-shadow: 0 2px 7px #ffe2741a;
+    }
+    .nav-card:hover {
+      background: linear-gradient(110deg, #009afd22 20%, #ffe274 98%);
+      color: #19437a;
+      transform: scale(1.06) translateY(-4px);
+      box-shadow: 0 12px 46px #009afd49;
+      text-shadow: 0 2px 12px #ffe27433;
+      border-color: #009afd;
+    }
+    main {
+      max-width: 940px;
+      margin: 1.9em auto 2.5em auto;
+      padding: 2em 1em;
+      background: rgba(40,56,112,0.12);
+      border-radius: 21px;
+      box-shadow: 0 6px 38px rgba(30,60,120,.11);
+      animation: fadeIn 1.2s;
+      font-size:1.09em;
+    }
+    h2, h3 {
+      color: #ffe274;
+    }
+    h3 {
+      margin-top: 2.5em;
+      font-size: 1.21em;
+      border-left: 4px solid #009afd;
+      padding-left: 13px;
+      letter-spacing: 1.2px;
+      font-weight:800;
+      color:#ffe274;
+      background: -webkit-linear-gradient(0deg,#ffe274 74%,#009afd 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+    }
+    .acordeon {
+      margin: 1.6em 0;
+    }
+    .acordeon-item {
+      background: linear-gradient(110deg,#009afd0f 55%, #ffe27412 95%);
+      border-radius: 14px;
+      margin-bottom: .9em;
+      overflow: hidden;
+      border-left: 5px solid #ffe274;
+      border-bottom: 1.7px solid #009afd33;
+      box-shadow: 0 3px 17px #009afd13;
+      transition: box-shadow .22s;
+    }
+    .acordeon-header {
+      padding: 1.2em 1.3em;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1.16em;
+      color: #122755;
+      background: linear-gradient(90deg, #ffe274bb 68%, #009afd20 100%);
+      transition: background .24s, color .18s;
+    }
+    .acordeon-header:hover, .acordeon-header.active {
+      background: linear-gradient(90deg, #009afd 18%, #ffe274 92%);
+      color: #fff;
+    }
+    .acordeon-body {
+      display: none;
+      padding: 1.3em 1.3em;
+      background: rgba(255,255,255,.12);
+      color: #fff;
+      animation: slideDown .5s;
+      font-size: 1.06em;
+      letter-spacing: .4px;
+      box-shadow: 0 2px 10px #009afd12;
+    }
+    @keyframes fadeIn {from {opacity: 0;} to {opacity: 1;}}
+    @keyframes slideDown {from {max-height: 0; opacity: 0;} to {max-height: 450px; opacity: 1;}}
+    @media (max-width: 700px){
+      .hero-bar, main {padding: 1.1em;}
+      .nav-grid{grid-template-columns:1fr;}
+      .acordeon-header, .acordeon-body{font-size:1em;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Estatutos Sociedad V Kenya</h1>
+    <nav>
+      <a href="index1.html">Inicio</a>
+      <a href="#derechos">Derechos</a>
+      <a href="#organos">Órganos</a>
+      <a href="#equipos">Equipos</a>
+      <a href="#comites">Comités</a>
+      <a href="#jefatura">Jefatura</a>
+      <a href="#ingreso">Ingreso/Retiro</a>
+      <a href="#uniforme">Uniforme</a>
+      <a href="#conflictos">Conflictos</a>
+    </nav>
+    <div class="hero-bar">Consulta nuestros estatutos oficiales y descubre cómo organizamos el liderazgo, la convivencia y el crecimiento en Harambee V Kenya.</div>
+  </header>
+  <main>
+    <div class="estatutos-nav">
+      <div class="nav-grid">
+        <a href="#derechos" class="nav-card"><span>📜</span><div>Derechos y deberes</div></a>
+        <a href="#organos" class="nav-card"><span>🏛️</span><div>Órganos y roles</div></a>
+        <a href="#equipos" class="nav-card"><span>👥</span><div>El equipo</div></a>
+        <a href="#comites" class="nav-card"><span>🗂️</span><div>Comités fijos y móviles</div></a>
+        <a href="#jefatura" class="nav-card"><span>🎓</span><div>Jefatura y liderazgo</div></a>
+        <a href="#ingreso" class="nav-card"><span>🎒</span><div>Ingreso y retiro</div></a>
+        <a href="#uniforme" class="nav-card"><span>🧢</span><div>Uniforme y equipo de bolsillo</div></a>
+        <a href="#conflictos" class="nav-card"><span>⚖️</span><div>Conflictos y resoluciones</div></a>
+      </div>
+    </div>
+    <div class="acordeon">
+      <div class="acordeon-item" id="derechos">
+        <div class="acordeon-header">1. Derechos y deberes</div>
+        <div class="acordeon-body">
+          <b>Derechos:</b><br>
+          Ser respetado por los demás pioneros y dirigentes.<br>
+          Expresarse libremente sin temor a ser juzgado y ser escuchado.<br>
+          Compartir un espacio adecuado, educación y alegría.<br>
+          Participar activamente en las actividades del programa scout.<br>
+          Elegir y ser elegido en órganos de gobierno, voz y voto, recibir sesiones formativas, reconocimiento, acompañamiento.<br>
+          Contar con jefes capacitados.<br>
+          Ser informado de decisiones importantes.<br><br>
+          <b>Deberes:</b><br>
+          Cumplir la Ley y Promesa del pionero.<br>
+          Portar el uniforme correctamente.<br>
+          Respetar integridad y bienestar de la comunidad.<br>
+          Participar en planeación y ejecución del programa.<br>
+          Asistir puntual, informar inasistencia, definir disponibilidad al inicio de semestre.<br>
+          Participar activamente, cuidar elementos místicos.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="organos">
+        <div class="acordeon-header">2. Funcionamiento de los órganos de gobierno y roles</div>
+        <div class="acordeon-body">
+          <b>Asamblea de Sociedad</b>: máxima autoridad, miembros con voz y voto, decisiones en democracia, presidentes y secretarios elegidos. Planifica y evalúa actividades y estatutos.<br>
+          <b>Consejo de Ley</b>: conformado por directores de equipo/comités, líder y asistentes. Revisa marcha de la sociedad, cumple estatutos y promueve buen clima.<br>
+          <b>Comité de Equipo</b>: reunión donde se planifican acciones, evalúan y transmiten propuestas, progresión personal y grupal.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="equipos">
+        <div class="acordeon-header">3. El equipo</div>
+        <div class="acordeon-body">
+          Grupo básico de 5/6 pioneros, coeducativo, equipo permanente y núcleo de identidad. Director elegido por sus pares. Responsabilidades repartidas, reglas de oro, historia y trabajo comunitario.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="comites">
+        <div class="acordeon-header">4. Comités fijos y móviles</div>
+        <div class="acordeon-body">
+          <b>Comités fijos:</b> Educación, Solidaridad y Vigilancia (según cooperativismo, para formación, celebraciones y control de estatutos).<br>
+          <b>Comités móviles:</b> Proyectos específicos, pioneros rotan según intereses y necesidades. Duración limitada al proyecto.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="jefatura">
+        <div class="acordeon-header">5. Jefatura y liderazgo</div>
+        <div class="acordeon-body">
+          Líder de Sociedad y asistentes son referentes de valores, motivación y acompañamiento de adolescentes. Promueven clima de confianza, cuestionan, ayudan y valoran avances, se forman, colaboran con jefatura del grupo y organizan la vida asociativa.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="ingreso">
+        <div class="acordeon-header">6. Ingreso y retiro</div>
+        <div class="acordeon-body">
+          <b>Ingreso:</b> Para jóvenes de 15 a 17 años, adhesión voluntaria a estatutos, prueba de 2 meses y participación líder.<br>
+          <b>Retiro:</b> Entrega de materiales, informe y carta; evaluación de jefatura y trámite de “paz y salvo”.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="uniforme">
+        <div class="acordeon-header">7. Uniforme y equipo de bolsillo</div>
+        <div class="acordeon-body">
+          <b>Aspirantes:</b> Camiseta blanca o del grupo, pantalón azul oscuro/jean, calzado/medias negras, correa negra, gorra en salidas.<br>
+          <b>Uniformados:</b> Igual a aspirantes + camisa azul, insignias, pañoleta y giwell azul.<br>
+          <b>Equipo de bolsillo:</b> Pañuelo, lapicero, libreta, candela, costurero, plan de adelanto, claves, documentos y cuerda.<br>
+        </div>
+      </div>
+      <div class="acordeon-item" id="conflictos">
+        <div class="acordeon-header">8. Conflictos y resoluciones</div>
+        <div class="acordeon-body">
+          <b>Tardanzas:</b> Multas económicas crecientes según retraso.<br>
+          <b>Ausencias:</b> Justificación previa, tres consecutivas: acción jefatura.<br>
+          <b>Faltas de uniforme:</b> Multa por cada prenda.<br>
+          <b>Faltas ley/promesa:</b> Canal: Consejo de Ley → Asamblea → Jefatura.<br>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    document.querySelectorAll('.acordeon-header').forEach(header => {
+      header.addEventListener('click', function() {
+        document.querySelectorAll('.acordeon-body').forEach(b => b.style.display = 'none');
+        document.querySelectorAll('.acordeon-header').forEach(h => h.classList.remove('active'));
+        this.nextElementSibling.style.display = 'block';
+        this.classList.add('active');
+        window.location.hash = this.parentElement.id;
+      });
+    });
+    document.querySelectorAll('.acordeon-header')[0].click();
+  </script>
+</body>
+</html>
